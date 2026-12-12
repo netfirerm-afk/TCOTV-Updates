@@ -1,8 +1,8 @@
 {
   "packageName": "br.com.tcotv.player",
-  "versionCode": 81,
-  "versionName": "0.9.69",
-  "apkUrl": "https://github.com/netfirerm-afk/TCOTV-Updates/releases/download/v0.9.69/TCOTV.apk",
-  "sha256": "300c6eb0e4719df2d57a86db7526a86a0f28f2b43002d34f3d6f6a2d3359f724",
+  "versionCode": 130,
+  "versionName": "0.9.118",
+  "apkUrl": "https://github.com/netfirerm-afk/TCOTV-Updates/releases/download/v0.9.118/TCOTV.apk",
+  "sha256": "abccc855825c52a1e20f01b7b86ee22cc86fe802ebd1099949f75e3628edd8b6",
   "notes": "Atualizacao oficial assinada do TCOTV."
 }
